@@ -446,4 +446,43 @@
           id: '1'
           name: Chicago-New York Daily Temperatures
           href: "./DailyTemperature_Chicago_NewYork_July2014_June2015.csv"
-	  
+- week: 13
+  days:
+    - date: "Nov 17"
+      items:
+        - type: "Lab"
+          id: "12"
+          name: Notes--ARIMA and SARIMA models
+          href: "./CodeLabTwelve153248Fall2026.ipynb"
+    - date: "Nov 17"
+      items:
+        - type: "Lecture"
+          id: "23 Notes"
+          name: Notes--VAR models applied to real data applications
+          href: "./LectureTwentyThree153248Fall2026.pdf"
+        - type: "Lecture"
+          id: "23 Code"
+          name: Notebook--VAR models applied to real data applications
+          href: "./CodeLectureTwentyThree153248Fall2026.ipynb"
+        - type: 'Lecture'
+          id: '23 In-class'
+          name: Handwritten Notes
+          href: "./HandwrittenNotesLectureTwentyThree153248Fall2026.pdf"
+        - type: 'Dataset'
+          id: '1'
+          name: GDP-PCEPI-FEDFUNDS Dataset
+          href: "./GDPC1_PCEPI_FEDFUNDS_16Nov2026.csv"
+    - date: "Nov 19"
+      items:
+        - type: "Lecture"
+          id: "24 Notes"
+          name: Notes--VAR applied to Unemployment-Inflation-Interest Rates
+          href: "./LectureTwentyFour153248Fall2026.pdf"
+        - type: "Lecture"
+          id: "24 Code"
+          name: Notebook--VAR applied to Unemployment-Inflation-Interest Rates
+          href: "./CodeLectureTwentyFour153248Fall2026.ipynb"
+        - type: 'Lecture'
+          id: '24 In-class'
+          name: Handwritten Notes
+          href: "./HandwrittenNotesLectureTwentyFour153248Fall2026.pdf"	  
