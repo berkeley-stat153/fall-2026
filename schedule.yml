@@ -485,4 +485,34 @@
         - type: 'Lecture'
           id: '24 In-class'
           name: Handwritten Notes
-          href: "./HandwrittenNotesLectureTwentyFour153248Fall2026.pdf"	  
+          href: "./HandwrittenNotesLectureTwentyFour153248Fall2026.pdf"
+- week: 14
+  days:
+    - date: "Nov 24"
+      items:
+        - type: "Lab"
+          id: "13"
+          name: Notes--Recap of VAR Modeling
+          href: "./CodeLabThirteen153248Fall2026.ipynb"
+        - type: 'Dataset'
+          id: '1'
+          name: Housing Permits Dataset
+          href: "./PERMIT1_21Nov2026.csv"	  
+        - type: 'Dataset'
+          id: '2'
+          name: Housing Starts Dataset
+          href: "./HOUST1F_21Nov2026.csv"	  
+    - date: "Nov 24"
+      items:
+        - type: "Lecture"
+          id: "25 Notes"
+          name: Notes--Nonlinear AutoRegression
+          href: "./LectureTwentyFive153248Fall2026.pdf"
+        - type: "Lecture"
+          id: "25 Code"
+          name: Notebook--Nonlinear AutoRegression
+          href: "./CodeLectureTwentyFive153248Fall2026.ipynb"
+        - type: 'Lecture'
+          id: '25 In-class'
+          name: Handwritten Notes
+          href: "./HandwrittenNotesLectureTwentyFive153248Fall2026.pdf"
