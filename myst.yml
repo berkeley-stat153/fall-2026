@@ -81,11 +81,11 @@ project:
       - file: CodeLabTwelve153248Fall2026.ipynb
       - file: CodeLectureTwentyThree153248Fall2026.ipynb
       - file: CodeLectureTwentyFour153248Fall2026.ipynb
-    - title: Week 13
+    - title: Week 14
       children:
       - file: CodeLabThirteen153248Fall2026.ipynb
       - file: CodeLectureTwentyFive153248Fall2026.ipynb
-    - title: Week 14
+    - title: Week 15
       children:
       - file: CodeLabFourteen153248Fall2026.ipynb
       - file: CodeLectureTwentySix153248Fall2026.ipynb
